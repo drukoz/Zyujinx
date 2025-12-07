@@ -1,0 +1,61 @@
+[0] [Info] Ui: === Zyujinx TUI started ===
+[1] [Info] Ui: === Zyujinx TUI started ===
+[0] [Info] Ui: === Zyujinx TUI started ===
+[0] [Info] Ui: === Zyujinx TUI started ===
+[0] [Info] Ui: Emulator bridge initialized
+[1] [Info] Ui: Real emulator core initialized
+[1553] [Info] Ui: Loading game: /Users/drukoz/Downloads/Ryujinx/Zyujinx/zig-out/bin/Paper Mario The Thousand Year Door.nsp
+[1553] [Info] Application: Initializing emulator subsystems...
+[1553] [Info] Application:   [1/7] Memory subsystem
+[1553] [Info] Application:   [2/7] CPU subsystem (JIT: false)
+[1553] [Debug] Application:     Connected memory interface to CPU context
+[1553] [Info] Application:   [3/7] Graphics subsystem (config.Config.GraphicsBackend.opengl)
+[1585] [Debug] Application:     Display manager initialized (1280x720)
+[1585] [Info] Application:   [4/7] Audio subsystem (config.Config.AudioBackend.openal)
+[1585] [Info] Application:   [5/7] Input subsystem
+[1585] [Info] Application:   [6/7] HLE kernel subsystem
+[1585] [Warning] Application:     Failed to load keys from /Users/drukoz/Documents/Zyujinx/system/prod.keys: error.FileNotFound
+[1585] [Warning] Application:     NCA decryption will not be available
+[1585] [Info] Application:   [7/7] Service manager
+[1585] [Info] Application:   [7.5/9] Auto-registering HLE services
+[1586] [Info] Application:   [8/9] SVC handler
+[1586] [Info] Application:   [9/9] Essential services
+[1586] [Debug] Application:     Initialized HID with default controller
+[1586] [Debug] Application:     Initialized display manager
+[1586] [Warning] Application:     Failed to initialize content manager: error.FileNotFound
+[1586] [Warning] Application:     NSP/XCI loading will not be available
+[1586] [Info] Application: Emulator initialization complete
+[1586] [Info] Ui: Emulator subsystems initialized
+[1586] [Info] Application: Loading game: /Users/drukoz/Downloads/Ryujinx/Zyujinx/zig-out/bin/Paper Mario The Thousand Year Door.nsp
+[1586] [Info] Application: Detected format: emulator.Emulator.RomFormat.NSP
+[1586] [Info] Application: ROM size: 5456786689 bytes
+[1586] [Info] Application: Loading packaged game (NSP/XCI)
+[0] [Info] Ui: === Zyujinx TUI started ===
+[1] [Info] Ui: Emulator bridge initialized
+[1] [Info] Ui: Real emulator core initialized
+[1007] [Info] Ui: Loading game: /Users/drukoz/Downloads/Ryujinx/Zyujinx/zig-out/bin/Paper Mario The Thousand Year Door.nsp
+[1007] [Info] Application: Initializing emulator subsystems...
+[1007] [Info] Application:   [1/7] Memory subsystem
+[1007] [Info] Application:   [2/7] CPU subsystem (JIT: false)
+[1007] [Debug] Application:     Connected memory interface to CPU context
+[1007] [Info] Application:   [3/7] Graphics subsystem (config.Config.GraphicsBackend.opengl)
+[1039] [Debug] Application:     Display manager initialized (1280x720)
+[1039] [Info] Application:   [4/7] Audio subsystem (config.Config.AudioBackend.openal)
+[1039] [Info] Application:   [5/7] Input subsystem
+[1039] [Info] Application:   [6/7] HLE kernel subsystem
+[1040] [Warning] Application:     Failed to load keys from /Users/drukoz/Documents/Zyujinx/system/prod.keys: error.FileNotFound
+[1040] [Warning] Application:     NCA decryption will not be available
+[1040] [Info] Application:   [7/7] Service manager
+[1040] [Info] Application:   [7.5/9] Auto-registering HLE services
+[1040] [Info] Application:   [8/9] SVC handler
+[1040] [Info] Application:   [9/9] Essential services
+[1040] [Debug] Application:     Initialized HID with default controller
+[1040] [Debug] Application:     Initialized display manager
+[1040] [Warning] Application:     Failed to initialize content manager: error.FileNotFound
+[1040] [Warning] Application:     NSP/XCI loading will not be available
+[1040] [Info] Application: Emulator initialization complete
+[1040] [Info] Ui: Emulator subsystems initialized
+[1040] [Info] Application: Loading game: /Users/drukoz/Downloads/Ryujinx/Zyujinx/zig-out/bin/Paper Mario The Thousand Year Door.nsp
+[1040] [Info] Application: Detected format: emulator.Emulator.RomFormat.NSP
+[1040] [Info] Application: ROM size: 5456786689 bytes
+[1040] [Info] Application: Loading packaged game (NSP/XCI)

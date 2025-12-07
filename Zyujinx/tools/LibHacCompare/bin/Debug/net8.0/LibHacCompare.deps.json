@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LibHacCompare/1.0.0": {
+        "dependencies": {
+          "Ryujinx.LibHac": "0.21.0-alpha.126"
+        },
+        "runtime": {
+          "LibHacCompare.dll": {}
+        }
+      },
+      "Ryujinx.LibHac/0.21.0-alpha.126": {
+        "runtime": {
+          "lib/net8.0/LibHac.dll": {
+            "assemblyVersion": "0.21.0.0",
+            "fileVersion": "0.21.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LibHacCompare/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ryujinx.LibHac/0.21.0-alpha.126": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-X5FZpphwtE48XlQi5L6W7WRD3VcbalIksdNVzVRqxSo7uOXxot0EzynBm1Eiuq7zZndrkk46Nc3QRTBDQVBlqA==",
+      "path": "ryujinx.libhac/0.21.0-alpha.126",
+      "hashPath": "ryujinx.libhac.0.21.0-alpha.126.nupkg.sha512"
+    }
+  }
+}

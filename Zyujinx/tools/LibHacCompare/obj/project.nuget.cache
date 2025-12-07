@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lEm4m3mTqV8=",
+  "success": true,
+  "projectFilePath": "/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/LibHacCompare.csproj",
+  "expectedPackageFiles": [
+    "/Users/drukoz/.nuget/packages/ryujinx.libhac/0.21.0-alpha.126/ryujinx.libhac.0.21.0-alpha.126.nupkg.sha512"
+  ],
+  "logs": []
+}

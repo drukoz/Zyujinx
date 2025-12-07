@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/LibHac.csproj": {}
+  },
+  "projects": {
+    "/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/LibHac.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/LibHac.csproj",
+        "projectName": "LibHac",
+        "projectPath": "/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/LibHac.csproj",
+        "packagesPath": "/Users/drukoz/.nuget/packages/",
+        "outputPath": "/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/drukoz/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "netcoreapp8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "netcoreapp8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/drukoz/.dotnet8/sdk/8.0.415/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

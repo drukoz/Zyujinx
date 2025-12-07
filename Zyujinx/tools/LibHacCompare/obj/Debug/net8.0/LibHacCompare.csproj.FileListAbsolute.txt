@@ -1,0 +1,17 @@
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.csproj.AssemblyReference.cache
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.GeneratedMSBuildEditorConfig.editorconfig
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.AssemblyInfoInputs.cache
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.AssemblyInfo.cs
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.csproj.CoreCompileInputs.cache
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHacCompare
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHacCompare.deps.json
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHacCompare.runtimeconfig.json
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHacCompare.dll
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHacCompare.pdb
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/bin/Debug/net8.0/LibHac.dll
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCo.430FFB08.Up2Date
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.dll
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/refint/LibHacCompare.dll
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.pdb
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/LibHacCompare.genruntimeconfig.cache
+/Users/drukoz/Downloads/Ryujinx/Zyujinx/tools/LibHacCompare/obj/Debug/net8.0/ref/LibHacCompare.dll

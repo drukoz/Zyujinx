@@ -1,0 +1,2 @@
+/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/Debug/netcoreapp8.0/LibHac.GeneratedMSBuildEditorConfig.editorconfig
+/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/Debug/netcoreapp8.0/LibHac.csproj.CoreCompileInputs.cache

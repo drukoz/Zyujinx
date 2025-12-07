@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>LibHac</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcoreapp8.0</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>11.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Security.Cryptography" />
+    <Reference Include="System.Collections" />
+    <Reference Include="System.Threading" />
+    <Reference Include="System.Memory" />
+    <Reference Include="System.Runtime.Intrinsics" />
+    <Reference Include="System.Runtime.Numerics" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Numerics.Vectors" />
+    <Reference Include="System.Linq" />
+    <Reference Include="System.Console" />
+    <Reference Include="System.Runtime.InteropServices" />
+    <Reference Include="System.Threading.Thread" />
+    <Reference Include="System.IO.FileSystem.DriveInfo" />
+  </ItemGroup>
+</Project>

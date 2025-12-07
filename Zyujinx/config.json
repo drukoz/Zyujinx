@@ -1,0 +1,16 @@
+{
+  "graphics_backend": "vulkan",
+  "audio_backend": "openal",
+  "enable_jit": true,
+  "enable_pptc": true,
+  "cpu_threads": 16,
+  "graphics": {
+    "enable_vsync": true,
+    "max_anisotropy": 16.0,
+    "resolution_scale": 1.0
+  },
+  "audio": {
+    "volume": 1.00,
+    "enable_audio": true
+  }
+}

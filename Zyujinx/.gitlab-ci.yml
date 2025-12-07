@@ -1,0 +1,114 @@
+# GitLab CI/CD Configuration for Zyujinx
+
+stages:
+  - format
+  - build
+  - test
+  - cross-compile
+  - docs
+
+variables:
+  ZIG_VERSION: "master"
+
+# Cache Zig artifacts
+.cache_template: &cache_config
+  cache:
+    key: ${CI_COMMIT_REF_SLUG}
+    paths:
+      - .zig-cache/
+      - zig-out/
+
+# Format check
+format-check:
+  stage: format
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache curl tar xz
+    - curl -L https://ziglang.org/builds/zig-linux-x86_64-${ZIG_VERSION}.tar.xz | tar -xJ
+    - export PATH="$PWD/zig-linux-x86_64-${ZIG_VERSION}:$PATH"
+  script:
+    - zig build fmt-check
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - if: '$CI_COMMIT_BRANCH == "develop"'
+
+# Linux build jobs
+.linux_build_template: &linux_build
+  stage: build
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache curl tar xz
+    - curl -L https://ziglang.org/builds/zig-linux-x86_64-${ZIG_VERSION}.tar.xz | tar -xJ
+    - export PATH="$PWD/zig-linux-x86_64-${ZIG_VERSION}:$PATH"
+  <<: *cache_config
+
+build-linux-debug:
+  <<: *linux_build
+  script:
+    - zig build -Doptimize=Debug
+  artifacts:
+    paths:
+      - zig-out/bin/
+
+build-linux-release:
+  <<: *linux_build
+  script:
+    - zig build -Doptimize=ReleaseFast
+  artifacts:
+    paths:
+      - zig-out/bin/
+    name: "zyujinx-linux-${CI_COMMIT_SHORT_SHA}"
+
+# Test jobs
+test-all:
+  stage: test
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache curl tar xz
+    - curl -L https://ziglang.org/builds/zig-linux-x86_64-${ZIG_VERSION}.tar.xz | tar -xJ
+    - export PATH="$PWD/zig-linux-x86_64-${ZIG_VERSION}:$PATH"
+  script:
+    - zig build test
+  <<: *cache_config
+  dependencies:
+    - build-linux-debug
+
+# Cross-compilation
+cross-compile-all:
+  stage: cross-compile
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache curl tar xz
+    - curl -L https://ziglang.org/builds/zig-linux-x86_64-${ZIG_VERSION}.tar.xz | tar -xJ
+    - export PATH="$PWD/zig-linux-x86_64-${ZIG_VERSION}:$PATH"
+  script:
+    - zig build build-all -Doptimize=ReleaseFast
+  artifacts:
+    paths:
+      - zig-out/bin/
+    name: "zyujinx-all-platforms-${CI_COMMIT_SHORT_SHA}"
+  <<: *cache_config
+  only:
+    - main
+    - develop
+    - tags
+
+# Documentation
+docs:
+  stage: docs
+  image: alpine:latest
+  before_script:
+    - apk add --no-cache curl tar xz
+    - curl -L https://ziglang.org/builds/zig-linux-x86_64-${ZIG_VERSION}.tar.xz | tar -xJ
+    - export PATH="$PWD/zig-linux-x86_64-${ZIG_VERSION}:$PATH"
+  script:
+    - zig build docs
+  artifacts:
+    paths:
+      - zig-out/docs/
+    name: "zyujinx-docs-${CI_COMMIT_SHORT_SHA}"
+  <<: *cache_config
+  only:
+    - main
+    - develop

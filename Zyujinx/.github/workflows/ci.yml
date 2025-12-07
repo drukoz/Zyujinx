@@ -1,0 +1,164 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  # Format check
+  format:
+    name: Format Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Check formatting
+        run: zig build fmt-check
+
+  # Build and test on Linux
+  linux-build:
+    name: Linux Build & Test
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        optimize: [Debug, ReleaseSafe, ReleaseFast]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Build
+        run: zig build -Doptimize=${{ matrix.optimize }}
+
+      - name: Run tests
+        run: zig build test -Doptimize=${{ matrix.optimize }}
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        if: matrix.optimize == 'ReleaseFast'
+        with:
+          name: zyujinx-linux-x64
+          path: zig-out/bin/zyujinx
+
+  # Build and test on macOS
+  macos-build:
+    name: macOS Build & Test
+    runs-on: macos-latest
+    strategy:
+      matrix:
+        optimize: [Debug, ReleaseSafe, ReleaseFast]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Build
+        run: zig build -Doptimize=${{ matrix.optimize }}
+
+      - name: Run tests
+        run: zig build test -Doptimize=${{ matrix.optimize }}
+
+      - name: Upload artifacts (x64)
+        uses: actions/upload-artifact@v4
+        if: matrix.optimize == 'ReleaseFast'
+        with:
+          name: zyujinx-macos-x64
+          path: zig-out/bin/zyujinx
+
+  # Build and test on Windows
+  windows-build:
+    name: Windows Build & Test
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        optimize: [Debug, ReleaseSafe, ReleaseFast]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Build
+        run: zig build -Doptimize=${{ matrix.optimize }}
+
+      - name: Run tests
+        run: zig build test -Doptimize=${{ matrix.optimize }}
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        if: matrix.optimize == 'ReleaseFast'
+        with:
+          name: zyujinx-windows-x64
+          path: zig-out/bin/zyujinx.exe
+
+  # Cross-compilation test
+  cross-compile:
+    name: Cross-Compilation Test
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Build all platforms
+        run: zig build build-all -Doptimize=ReleaseFast
+
+      - name: Upload all platform builds
+        uses: actions/upload-artifact@v4
+        with:
+          name: zyujinx-all-platforms
+          path: zig-out/bin/
+
+  # Documentation generation
+  docs:
+    name: Generate Documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Zig
+        uses: goto-bus-stop/setup-zig@v2
+        with:
+          version: master
+
+      - name: Generate docs
+        run: zig build docs
+
+      - name: Upload documentation
+        uses: actions/upload-artifact@v4
+        with:
+          name: documentation
+          path: zig-out/docs/
+
+  # Full CI pipeline
+  ci-complete:
+    name: CI Complete
+    runs-on: ubuntu-latest
+    needs: [format, linux-build, macos-build, windows-build, cross-compile, docs]
+    steps:
+      - name: All checks passed
+        run: echo "All CI checks completed successfully!"

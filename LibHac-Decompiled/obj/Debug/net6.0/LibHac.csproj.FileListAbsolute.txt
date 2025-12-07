@@ -1,0 +1,3 @@
+/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/Debug/net6.0/LibHac.csproj.AssemblyReference.cache
+/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/Debug/net6.0/LibHac.GeneratedMSBuildEditorConfig.editorconfig
+/Users/drukoz/Downloads/Ryujinx/LibHac-Decompiled/obj/Debug/net6.0/LibHac.csproj.CoreCompileInputs.cache
